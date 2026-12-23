@@ -1,0 +1,5 @@
+{"name":"taskapp","private":true,"scripts":{
+"setup":"npm i --prefix backend && npm i --prefix frontend",
+"build":"npm run build --prefix frontend",
+"start":"npm start --prefix backend",
+"test":"npm test --prefix backend"}}
